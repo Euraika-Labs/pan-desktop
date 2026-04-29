@@ -205,7 +205,7 @@ auto_back_merge:
         exit 0
       fi
 
-      git config --global user.email "gitlab-ci@euraika.net"
+      git config --global user.email "${GITLAB_USER_EMAIL:-gitlab-ci@euraika.net}"
       git config --global user.name "Pan Desktop Auto-merge Bot"
 
       WORK_DIR=$(mktemp -d)
